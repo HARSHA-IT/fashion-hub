@@ -1,0 +1,395 @@
+
+.fh-reviews {
+  margin: 55px 0;
+  color: #292323;
+}
+
+.fh-reviews-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.fh-reviews-heading > svg {
+  color: #a56b78;
+}
+
+.fh-reviews-eyebrow {
+  color: #a56b78;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fh-reviews-heading h2 {
+  margin: 7px 0;
+  font-size: 30px;
+}
+
+.fh-reviews-heading p,
+.fh-rating-message p {
+  margin: 0;
+  color: #777;
+  line-height: 1.6;
+}
+
+.fh-rating-summary {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 25px;
+  border: 1px solid #eee5e6;
+  border-radius: 15px;
+  background: #fffafa;
+  margin-bottom: 30px;
+}
+
+.fh-rating-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  min-width: 130px;
+}
+
+.fh-rating-number strong {
+  font-size: 42px;
+}
+
+.fh-rating-number > span {
+  color: #777;
+  font-size: 12px;
+}
+
+.fh-rating-message h3 {
+  margin: 0 0 8px;
+}
+
+.fh-review-stars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.fh-review-star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #d5d0ce;
+}
+
+.fh-review-star.active {
+  color: #e5a43b;
+}
+
+.fh-review-star:not(:disabled) {
+  cursor: pointer;
+}
+
+.fh-review-form-card {
+  padding: 25px;
+  border: 1px solid #eee5e6;
+  border-radius: 15px;
+  margin-bottom: 35px;
+  background: #fff;
+}
+
+.fh-review-form-card h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.fh-review-form-subtitle {
+  margin: 0 0 22px;
+  color: #777;
+}
+
+.fh-review-label {
+  display: block;
+  margin: 19px 0 9px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fh-review-form-card input[type="text"],
+.fh-review-form-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #e6dddd;
+  border-radius: 9px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  background: #fff;
+}
+
+.fh-review-form-card input:focus,
+.fh-review-form-card textarea:focus {
+  border-color: #a56b78;
+  box-shadow: 0 0 0 3px #a56b7818;
+}
+
+.fh-review-form-card textarea {
+  resize: vertical;
+}
+
+.fh-review-upload {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  border: 1px dashed #c9a8af;
+  border-radius: 10px;
+  background: #fffafa;
+  color: #995f6d;
+  cursor: pointer;
+}
+
+.fh-review-upload span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.fh-review-upload small {
+  color: #888;
+  font-weight: 400;
+}
+
+.fh-review-preview {
+  position: relative;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.fh-review-preview img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.fh-review-preview button {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.fh-review-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #a56b78;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.fh-review-submit:hover {
+  background: #895361;
+}
+
+.fh-review-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.fh-review-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.fh-review-message.error {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+.fh-review-message.success {
+  background: #effaf2;
+  color: #24733d;
+}
+
+.fh-review-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  margin-bottom: 30px;
+  border-radius: 9px;
+  background: #fffafa;
+  color: #79545d;
+}
+
+.fh-review-info p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.fh-review-list > h3 {
+  margin-bottom: 20px;
+}
+
+.fh-review-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #eee7e7;
+}
+
+.fh-review-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fh-review-avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #f5e9ec;
+  color: #995f6d;
+}
+
+.fh-review-user > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fh-review-user strong {
+  font-size: 14px;
+}
+
+.fh-review-user span {
+  color: #888;
+  font-size: 12px;
+}
+
+.fh-review-rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.fh-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #31834b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fh-review-item h4 {
+  margin: 12px 0 7px;
+  font-size: 16px;
+}
+
+.fh-review-comment {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.fh-review-photo-link {
+  display: inline-block;
+  margin-top: 14px;
+}
+
+.fh-review-photo-link img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.fh-review-empty,
+.fh-review-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 40px 15px;
+  color: #888;
+  text-align: center;
+}
+
+.fh-review-empty h4 {
+  margin: 0;
+  color: #333;
+}
+
+.fh-review-empty p {
+  margin: 0;
+}
+
+.fh-review-spinner {
+  animation: fh-review-spin 1s linear infinite;
+}
+
+@keyframes fh-review-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .fh-reviews-heading h2 {
+    font-size: 24px;
+  }
+
+  .fh-rating-summary {
+    align-items: flex-start;
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .fh-rating-number {
+    min-width: 105px;
+  }
+
+  .fh-rating-number strong {
+    font-size: 34px;
+  }
+
+  .fh-review-form-card {
+    padding: 17px;
+  }
+}

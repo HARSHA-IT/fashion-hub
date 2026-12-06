@@ -30,3 +30,19 @@ frontend/dist/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Build and temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python test/cache files
+.pytest_cache/
+.mypy_cache/
+
+# Local environment files
+.env.local
+.env.production
+
+backend/main_backup.py
+backend/preview.html

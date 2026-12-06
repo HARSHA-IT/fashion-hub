@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Hub - Order Confirmation</title>
+</head>
+
+<body style="margin:0; padding:30px; background:#f5f3f0; font-family:Arial,sans-serif;">
+
+    <div style="max-width:600px; margin:auto; background:white; border-radius:12px; overflow:hidden;">
+
+        <div style="background:#292524; color:white; text-align:center; padding:30px;">
+            <h1 style="margin:0;">FASHION HUB</h1>
+            <p style="margin-bottom:0;">Style that speaks for you</p>
+        </div>
+
+        <div style="padding:30px; color:#292524;">
+
+            <h2>Thank you for your order!</h2>
+
+            <p>Hello {{ customer_name }},</p>
+
+            <p>Your order has been successfully placed. Here are your order details:</p>
+
+            <div style="background:#f5f3f0; padding:18px; border-radius:8px;">
+                <p><strong>Order ID:</strong> #{{ order_id }}</p>
+                <p><strong>Order Date:</strong> {{ order_date }}</p>
+                <p><strong>Order Status:</strong> {{ order_status }}</p>
+            </div>
+
+            <h3>Order Summary</h3>
+
+            {% for item in items %}
+            <div style="padding:12px; border-bottom:1px solid #ddd;">
+                <strong>{{ item.product_name }}</strong><br>
+                Size: {{ item.size }}<br>
+                Quantity: {{ item.quantity }}<br>
+                Price: ₹{{ item.unit_price }}
+            </div>
+            {% endfor %}
+
+            <hr style="border:0; border-top:1px solid #ddd;">
+
+            <h3>Total Amount: ₹{{ total }}</h3>
+
+            <p><strong>Payment Method:</strong> Cash on Delivery</p>
+            <p><strong>Payment Status:</strong> Pending</p>
+
+            <h3>Delivery Address</h3>
+            <p>{{ delivery_address }}</p>
+
+            <p style="margin-top:30px;">
+                Thank you for shopping with Fashion Hub!
+            </p>
+
+        </div>
+
+        <div style="background:#292524; color:white; text-align:center; padding:18px;">
+            <p style="margin:0;">© Fashion Hub</p>
+            <p style="margin:8px 0 0;">Thank you for choosing us.</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
